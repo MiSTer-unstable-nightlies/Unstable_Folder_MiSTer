@@ -145,13 +145,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Chip8_MiSTer/releases/download/unstable-builds/Chip8_unstable_20261120_1604b4.rbf"
         },
-        "_Unstable/ColecoVision_unstable_20260912_128681.rbf": {
-            "hash": "66c5eb879ddbf78821780f0abf7ecaa6",
-            "size": 2833908,
+        "_Unstable/ColecoVision_unstable_20261130_03654f.rbf": {
+            "hash": "01aaddb5301989366dbe6626629ac0a0",
+            "size": 2819160,
             "tags": [
                 "colecovision"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ColecoVision_MiSTer/releases/download/unstable-builds/ColecoVision_unstable_20260912_128681.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ColecoVision_MiSTer/releases/download/unstable-builds/ColecoVision_unstable_20261130_03654f.rbf"
         },
         "_Unstable/GBA_unstable_20260722_05f3cb.rbf": {
             "hash": "339821a9e4277f4fe29c1e2293d59ab8",
@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261031_10082f.rbf": {
-            "hash": "1a1f621303afc0361604d4fc661d3936",
-            "size": 3783352,
+        "_Unstable/ZX-Spectrum_unstable_20261130_037d70.rbf": {
+            "hash": "a4d537ec973a76e9908bc7580019833f",
+            "size": 3777880,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261031_10082f.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261130_037d70.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1795956592,
+    "timestamp": 1796042669,
     "v": 1
 }
