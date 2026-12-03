@@ -41,13 +41,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Amstrad_MiSTer/releases/download/unstable-builds/Amstrad_unstable_20260509_149f20.rbf"
         },
-        "_Unstable/Apple-II_unstable_20261124_1579ee.rbf": {
-            "hash": "29c3adc942f21eb002a49a0b98478190",
-            "size": 4265408,
+        "_Unstable/Apple-II_unstable_20261202_2139c6.rbf": {
+            "hash": "36b726ce5009aae92d05ccb8aca1f404",
+            "size": 4239940,
             "tags": [
                 "appleii"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261124_1579ee.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261202_2139c6.rbf"
         },
         "_Unstable/Arcade-Galaga_unstable_20251210_0029d8.rbf": {
             "hash": "a6db608d547008de6aae134f0a2c4db8",
@@ -185,13 +185,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Genesis_MiSTer/releases/download/unstable-builds/Genesis_unstable_20221101_20c65f.rbf"
         },
-        "_Unstable/MSX_unstable_20260216_05862c.rbf": {
-            "hash": "cfdd6702de24fc3d0aeb8bdbd459ca87",
-            "size": 2703736,
+        "_Unstable/MSX_unstable_20261202_21aa61.rbf": {
+            "hash": "417a5ad329f3e23fef334fd29226ec5e",
+            "size": 2731040,
             "tags": [
                 "msx"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20260216_05862c.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20261202_21aa61.rbf"
         },
         "_Unstable/MacPlus_unstable_20261029_1875cc.rbf": {
             "hash": "5588046ca859b3070de0371a2733e058",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261202_002376": {
-            "hash": "af46dbc2f8d042499ea097178f3fc71b",
-            "size": 1473316,
+        "_Unstable/MiSTer_unstable_20261202_216477": {
+            "hash": "b906ad1f78a84f58cea18d0a6d852966",
+            "size": 1473300,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261202_002376"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261202_216477"
         },
         "_Unstable/Minimig_unstable_20261028_158088.rbf": {
             "hash": "21fac3c8dee94a89ea394e04f41f7ba5",
@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261130_14a2a5.rbf": {
-            "hash": "b2f51c3ecdcc542f28dff29f5767c456",
-            "size": 3735984,
+        "_Unstable/ZX-Spectrum_unstable_20261202_212e85.rbf": {
+            "hash": "463f59d18261d2a499260ddb3392d9b6",
+            "size": 3782512,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261130_14a2a5.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261202_212e85.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796231352,
+    "timestamp": 1796323782,
     "v": 1
 }
