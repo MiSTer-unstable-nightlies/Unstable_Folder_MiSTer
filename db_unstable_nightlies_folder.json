@@ -225,13 +225,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261202_216477"
         },
-        "_Unstable/Minimig_unstable_20261028_158088.rbf": {
-            "hash": "21fac3c8dee94a89ea394e04f41f7ba5",
-            "size": 3905076,
+        "_Unstable/Minimig_unstable_20261203_22d2fa.rbf": {
+            "hash": "ba951fdb4093130a4ed3c2f8fa7b8bcd",
+            "size": 3935828,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261028_158088.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261203_22d2fa.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261202_212e85.rbf": {
-            "hash": "463f59d18261d2a499260ddb3392d9b6",
-            "size": 3782512,
+        "_Unstable/ZX-Spectrum_unstable_20261203_21dd35.rbf": {
+            "hash": "84dce24efbb713b913918637d74bab71",
+            "size": 3764168,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261202_212e85.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261203_21dd35.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796323782,
+    "timestamp": 1796377865,
     "v": 1
 }
