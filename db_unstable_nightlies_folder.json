@@ -217,21 +217,21 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261202_216477": {
-            "hash": "b906ad1f78a84f58cea18d0a6d852966",
-            "size": 1473300,
+        "_Unstable/MiSTer_unstable_20261205_10c821": {
+            "hash": "67d176aae8a270d987a874b9b29258cf",
+            "size": 1473308,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261202_216477"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261205_10c821"
         },
-        "_Unstable/Minimig_unstable_20261203_22d2fa.rbf": {
-            "hash": "ba951fdb4093130a4ed3c2f8fa7b8bcd",
-            "size": 3935828,
+        "_Unstable/Minimig_unstable_20261205_10019f.rbf": {
+            "hash": "403477b795c5ac35871d2e319e87b8c6",
+            "size": 3889700,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261203_22d2fa.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261205_10019f.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -249,13 +249,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/NeoGeo_MiSTer/releases/download/unstable-builds/NeoGeo_unstable_20260519_061364.rbf"
         },
-        "_Unstable/PC88_unstable_20261204_19fb27.rbf": {
-            "hash": "29444856a8a4ce5904049abfb72704d3",
-            "size": 3353068,
+        "_Unstable/PC88_unstable_20261205_10afdd.rbf": {
+            "hash": "b9b343ed04a769594c55e95be2bb53ca",
+            "size": 3336252,
             "tags": [
                 "pc88"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261204_19fb27.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261205_10afdd.rbf"
         },
         "_Unstable/PSX_unstable_20261124_04ca0a.rbf": {
             "hash": "018cb577a5402c7a70e0e3246b12b960",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796461958,
+    "timestamp": 1796493786,
     "v": 1
 }
