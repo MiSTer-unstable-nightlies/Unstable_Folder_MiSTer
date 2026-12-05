@@ -353,13 +353,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20260709_1748dd.rbf"
         },
-        "_Unstable/VideoBrain_unstable_20261115_12ca28.rbf": {
-            "hash": "508ec63166712c533cda233527c1ba58",
-            "size": 3006556,
+        "_Unstable/VideoBrain_unstable_20261205_02cd73.rbf": {
+            "hash": "fb094b66973f089140d7ca1f64e06d9c",
+            "size": 3016008,
             "tags": [
                 "videobrain"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/VideoBrain_MiSTer/releases/download/unstable-builds/VideoBrain_unstable_20261115_12ca28.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/VideoBrain_MiSTer/releases/download/unstable-builds/VideoBrain_unstable_20261205_02cd73.rbf"
         },
         "_Unstable/X68000_unstable_20261102_09b5a0.rbf": {
             "hash": "f2c51375d89e2092891366db782263f7",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796433513,
+    "timestamp": 1796461958,
     "v": 1
 }
