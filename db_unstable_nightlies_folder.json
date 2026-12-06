@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261205_10c821": {
-            "hash": "67d176aae8a270d987a874b9b29258cf",
-            "size": 1473308,
+        "_Unstable/MiSTer_unstable_20261206_08d9f7": {
+            "hash": "bb78086a94dac6bf861e4dea24e921ce",
+            "size": 1473316,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261205_10c821"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261206_08d9f7"
         },
         "_Unstable/Minimig_unstable_20261205_10019f.rbf": {
             "hash": "403477b795c5ac35871d2e319e87b8c6",
@@ -249,13 +249,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/NeoGeo_MiSTer/releases/download/unstable-builds/NeoGeo_unstable_20260519_061364.rbf"
         },
-        "_Unstable/PC88_unstable_20261206_01d4c3.rbf": {
-            "hash": "1f980fd4dbd54a33885c8cebfe3b17d2",
-            "size": 3341916,
+        "_Unstable/PC88_unstable_20261206_08b1dc.rbf": {
+            "hash": "ba8345923b758bb808cb178e26bd76f9",
+            "size": 3350752,
             "tags": [
                 "pc88"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261206_01d4c3.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261206_08b1dc.rbf"
         },
         "_Unstable/PSX_unstable_20261124_04ca0a.rbf": {
             "hash": "018cb577a5402c7a70e0e3246b12b960",
@@ -353,13 +353,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20260709_1748dd.rbf"
         },
-        "_Unstable/VideoBrain_unstable_20261205_02cd73.rbf": {
-            "hash": "fb094b66973f089140d7ca1f64e06d9c",
-            "size": 3016008,
+        "_Unstable/VideoBrain_unstable_20261206_08f7da.rbf": {
+            "hash": "edb6a74ad32e6ce2fdd2aa04bf511f92",
+            "size": 2955908,
             "tags": [
                 "videobrain"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/VideoBrain_MiSTer/releases/download/unstable-builds/VideoBrain_unstable_20261205_02cd73.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/VideoBrain_MiSTer/releases/download/unstable-builds/VideoBrain_unstable_20261206_08f7da.rbf"
         },
         "_Unstable/X68000_unstable_20261102_09b5a0.rbf": {
             "hash": "f2c51375d89e2092891366db782263f7",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796542805,
+    "timestamp": 1796574919,
     "v": 1
 }
