@@ -105,13 +105,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Atari7800_MiSTer/releases/download/unstable-builds/Atari7800_unstable_20261127_207cd5.rbf"
         },
-        "_Unstable/AtariLynx_unstable_20260714_0467ec.rbf": {
-            "hash": "71212a6a32151de4034320f4db5db96f",
-            "size": 3143808,
+        "_Unstable/AtariLynx_unstable_20261206_17c066.rbf": {
+            "hash": "ccf273a1fab7470547c39d71866f1c43",
+            "size": 3150160,
             "tags": [
                 "atarilynx"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/AtariLynx_MiSTer/releases/download/unstable-builds/AtariLynx_unstable_20260714_0467ec.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/AtariLynx_MiSTer/releases/download/unstable-builds/AtariLynx_unstable_20261206_17c066.rbf"
         },
         "_Unstable/AtariST_unstable_20261116_10284c.rbf": {
             "hash": "72273273b7fea18273abfdb81fc06c30",
@@ -217,21 +217,21 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261206_08d9f7": {
-            "hash": "bb78086a94dac6bf861e4dea24e921ce",
+        "_Unstable/MiSTer_unstable_20261206_170f3f": {
+            "hash": "66004b71480728cf69a17866a99468da",
             "size": 1473316,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261206_08d9f7"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261206_170f3f"
         },
-        "_Unstable/Minimig_unstable_20261205_10019f.rbf": {
-            "hash": "403477b795c5ac35871d2e319e87b8c6",
-            "size": 3889700,
+        "_Unstable/Minimig_unstable_20261206_17b011.rbf": {
+            "hash": "b2211b4e77414c695b556aacb9410604",
+            "size": 4000652,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261205_10019f.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261206_17b011.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796574919,
+    "timestamp": 1796597667,
     "v": 1
 }
