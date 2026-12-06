@@ -249,13 +249,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/NeoGeo_MiSTer/releases/download/unstable-builds/NeoGeo_unstable_20260519_061364.rbf"
         },
-        "_Unstable/PC88_unstable_20261205_19e962.rbf": {
-            "hash": "2d8a93d736ca973ceeff4a5f82011c07",
-            "size": 3352816,
+        "_Unstable/PC88_unstable_20261206_01d4c3.rbf": {
+            "hash": "1f980fd4dbd54a33885c8cebfe3b17d2",
+            "size": 3341916,
             "tags": [
                 "pc88"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261205_19e962.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261206_01d4c3.rbf"
         },
         "_Unstable/PSX_unstable_20261124_04ca0a.rbf": {
             "hash": "018cb577a5402c7a70e0e3246b12b960",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796515741,
+    "timestamp": 1796542805,
     "v": 1
 }
