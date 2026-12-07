@@ -249,21 +249,21 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/NeoGeo_MiSTer/releases/download/unstable-builds/NeoGeo_unstable_20260519_061364.rbf"
         },
-        "_Unstable/PC88_unstable_20261206_08b1dc.rbf": {
-            "hash": "ba8345923b758bb808cb178e26bd76f9",
-            "size": 3350752,
+        "_Unstable/PC88_unstable_20261206_23e42f.rbf": {
+            "hash": "513dee9b315cb957a04d3a0f27fd6e76",
+            "size": 3365260,
             "tags": [
                 "pc88"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261206_08b1dc.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261206_23e42f.rbf"
         },
-        "_Unstable/PSX_unstable_20261124_04ca0a.rbf": {
-            "hash": "018cb577a5402c7a70e0e3246b12b960",
-            "size": 4330912,
+        "_Unstable/PSX_unstable_20261206_23c3df.rbf": {
+            "hash": "4c44e686113d0b210f5e8ae0136b3e51",
+            "size": 4380460,
             "tags": [
                 "psx"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PSX_MiSTer/releases/download/unstable-builds/PSX_unstable_20261124_04ca0a.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PSX_MiSTer/releases/download/unstable-builds/PSX_unstable_20261206_23c3df.rbf"
         },
         "_Unstable/S32X_unstable_20261120_16bd5b.rbf": {
             "hash": "456abc2faab28ce6afee7bcb29acd31e",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796597667,
+    "timestamp": 1796615715,
     "v": 1
 }
