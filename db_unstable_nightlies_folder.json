@@ -129,13 +129,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261029_227e0c.rbf"
         },
-        "_Unstable/CDi_unstable_20261113_13f39a.rbf": {
-            "hash": "08bbd4ddc1cd989dd2caa69d0f3e180c",
-            "size": 4001856,
+        "_Unstable/CDi_unstable_20261207_18da43.rbf": {
+            "hash": "3ba9834c0c98fbd5bfb1e26f1fb606c2",
+            "size": 4003552,
             "tags": [
                 "cdi"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/CDi_MiSTer/releases/download/unstable-builds/CDi_unstable_20261113_13f39a.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/CDi_MiSTer/releases/download/unstable-builds/CDi_unstable_20261207_18da43.rbf"
         },
         "_Unstable/Chip8_unstable_20261120_1604b4.rbf": {
             "hash": "32913a6171eb3188df2845db51ba8a09",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796615715,
+    "timestamp": 1796701534,
     "v": 1
 }
