@@ -225,13 +225,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261206_170f3f"
         },
-        "_Unstable/Minimig_unstable_20261206_17b011.rbf": {
-            "hash": "b2211b4e77414c695b556aacb9410604",
-            "size": 4000652,
+        "_Unstable/Minimig_unstable_20261209_1590df.rbf": {
+            "hash": "b8f35da8964eaeb2821ead7c15824e07",
+            "size": 4047776,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261206_17b011.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261209_1590df.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -385,13 +385,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/ZXNext_MISTer/releases/download/unstable-builds/ZXNext_unstable_20260928_14d6e3.rbf"
         },
-        "_Unstable/ao486_unstable_20261123_082233.rbf": {
-            "hash": "b87ce49838375b9926cd0d21f6ce5fac",
-            "size": 4228428,
+        "_Unstable/ao486_unstable_20261209_14263e.rbf": {
+            "hash": "7c5756bdacdc5a53d6e2cbe362c590a7",
+            "size": 4271660,
             "tags": [
                 "ao486"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ao486_MiSTer/releases/download/unstable-builds/ao486_unstable_20261123_082233.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ao486_MiSTer/releases/download/unstable-builds/ao486_unstable_20261209_14263e.rbf"
         },
         "_Unstable/menu_unstable_20261014_105c0f.rbf": {
             "hash": "754b12e2e4b30e56bbc563467598149d",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796742205,
+    "timestamp": 1796874654,
     "v": 1
 }
