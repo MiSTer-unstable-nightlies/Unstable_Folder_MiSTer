@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261203_21dd35.rbf": {
-            "hash": "84dce24efbb713b913918637d74bab71",
-            "size": 3764168,
+        "_Unstable/ZX-Spectrum_unstable_20261211_107a0c.rbf": {
+            "hash": "4d319a36345f4d3f5b6a1880a34c173c",
+            "size": 3837136,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261203_21dd35.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261211_107a0c.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -385,13 +385,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/ZXNext_MISTer/releases/download/unstable-builds/ZXNext_unstable_20260928_14d6e3.rbf"
         },
-        "_Unstable/ao486_unstable_20261210_21a201.rbf": {
-            "hash": "241e651b3809cf5d03ac5f13a69792c1",
-            "size": 4196732,
+        "_Unstable/ao486_unstable_20261211_1053ee.rbf": {
+            "hash": "3033f5959de303f230464bd3366d7875",
+            "size": 4224904,
             "tags": [
                 "ao486"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ao486_MiSTer/releases/download/unstable-builds/ao486_unstable_20261210_21a201.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ao486_MiSTer/releases/download/unstable-builds/ao486_unstable_20261211_1053ee.rbf"
         },
         "_Unstable/menu_unstable_20261014_105c0f.rbf": {
             "hash": "754b12e2e4b30e56bbc563467598149d",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1796982316,
+    "timestamp": 1797044314,
     "v": 1
 }
