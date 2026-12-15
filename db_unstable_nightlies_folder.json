@@ -41,13 +41,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Amstrad_MiSTer/releases/download/unstable-builds/Amstrad_unstable_20260509_149f20.rbf"
         },
-        "_Unstable/Apple-II_unstable_20261210_211872.rbf": {
-            "hash": "5aa54144b143dd1084925aa5720915a7",
-            "size": 4233276,
+        "_Unstable/Apple-II_unstable_20261214_1099d9.rbf": {
+            "hash": "0dc96f3ccf898132b03b3ed856e9b67a",
+            "size": 4253260,
             "tags": [
                 "appleii"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261210_211872.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261214_1099d9.rbf"
         },
         "_Unstable/Arcade-Galaga_unstable_20251210_0029d8.rbf": {
             "hash": "a6db608d547008de6aae134f0a2c4db8",
@@ -121,13 +121,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/AtariST_MiSTer/releases/download/unstable-builds/AtariST_unstable_20261116_10284c.rbf"
         },
-        "_Unstable/C64_unstable_20261210_21035b.rbf": {
-            "hash": "34c0b8c94397a38800c1d20a6c80daa2",
-            "size": 3976316,
+        "_Unstable/C64_unstable_20261214_10dee7.rbf": {
+            "hash": "3b313794d40a61ad79754feee19b7af9",
+            "size": 3984196,
             "tags": [
                 "c64"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261210_21035b.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261214_10dee7.rbf"
         },
         "_Unstable/CDi_unstable_20261207_18da43.rbf": {
             "hash": "3ba9834c0c98fbd5bfb1e26f1fb606c2",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261210_217d95": {
-            "hash": "a8d691511fd186f34ae237ed06787281",
+        "_Unstable/MiSTer_unstable_20261214_1193af": {
+            "hash": "f647116c7f278d5dffe2feae5f6c565c",
             "size": 1473316,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261210_217d95"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261214_1193af"
         },
         "_Unstable/Minimig_unstable_20261209_1590df.rbf": {
             "hash": "b8f35da8964eaeb2821ead7c15824e07",
@@ -281,13 +281,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/SMS_MiSTer/releases/download/unstable-builds/SMS_unstable_20261118_10770a.rbf"
         },
-        "_Unstable/SNES_unstable_20261105_18e747.rbf": {
-            "hash": "cf863d2409bbd9d4d4b304207b4c47b3",
-            "size": 4448248,
+        "_Unstable/SNES_unstable_20261214_109b0b.rbf": {
+            "hash": "b9ebb55849c602776f5647226f4d3328",
+            "size": 4444568,
             "tags": [
                 "snes"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261105_18e747.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261214_109b0b.rbf"
         },
         "_Unstable/ST-V_DualSDRAM_unstable_20261024_11671e.rbf": {
             "hash": "eb81fbd516a22100c7b4564707cd2a0f",
@@ -345,13 +345,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/TI-99_4A_MiSTer/releases/download/unstable-builds/Ti994a_unstable_20251210_0003b0.rbf"
         },
-        "_Unstable/TurboGrafx16_unstable_20260709_1748dd.rbf": {
-            "hash": "d4b6b5d617c6d9fbd194ed1a3ad8571b",
-            "size": 4234784,
+        "_Unstable/TurboGrafx16_unstable_20261214_10a8bf.rbf": {
+            "hash": "6ec4deadf74b5b4059459de90458df16",
+            "size": 4237048,
             "tags": [
                 "turbografx16"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20260709_1748dd.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20261214_10a8bf.rbf"
         },
         "_Unstable/VideoBrain_unstable_20261213_2331e6.rbf": {
             "hash": "9bf393d13d1024f3f102de77b8962a9d",
@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261211_107a0c.rbf": {
-            "hash": "4d319a36345f4d3f5b6a1880a34c173c",
-            "size": 3837136,
+        "_Unstable/ZX-Spectrum_unstable_20261214_10cdaf.rbf": {
+            "hash": "deee58bda813001cac455977db4259eb",
+            "size": 3802152,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261211_107a0c.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261214_10cdaf.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797243708,
+    "timestamp": 1797321292,
     "v": 1
 }
