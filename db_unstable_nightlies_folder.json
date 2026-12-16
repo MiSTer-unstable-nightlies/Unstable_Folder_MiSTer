@@ -193,13 +193,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20261202_21aa61.rbf"
         },
-        "_Unstable/MacPlus_unstable_20261215_080e4d.rbf": {
-            "hash": "08ef49ec28424cac1a5119df23e73593",
-            "size": 3055144,
+        "_Unstable/MacPlus_unstable_20261216_0335e4.rbf": {
+            "hash": "11ca4da2ada1a9ded504081da34a459b",
+            "size": 3110124,
             "tags": [
                 "macplus"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261215_080e4d.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261216_0335e4.rbf"
         },
         "_Unstable/MegaCD_unstable_20260730_15c9a5.rbf": {
             "hash": "1f55672a1135259430d7d6c7ba465da7",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261215_083430": {
-            "hash": "6647743554ed9abfc00c0a7ca22e3725",
+        "_Unstable/MiSTer_unstable_20261216_036d8b": {
+            "hash": "ae0095187db6d239c5c7f1e7e4d97270",
             "size": 1477428,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261215_083430"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261216_036d8b"
         },
         "_Unstable/Minimig_unstable_20261215_08ead6.rbf": {
             "hash": "b7089b06be35a84b2cc0592ab878bdd4",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797391292,
+    "timestamp": 1797432519,
     "v": 1
 }
