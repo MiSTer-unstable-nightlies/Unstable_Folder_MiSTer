@@ -193,13 +193,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20261202_21aa61.rbf"
         },
-        "_Unstable/MacPlus_unstable_20261029_1875cc.rbf": {
-            "hash": "5588046ca859b3070de0371a2733e058",
-            "size": 3053768,
+        "_Unstable/MacPlus_unstable_20261215_080e4d.rbf": {
+            "hash": "08ef49ec28424cac1a5119df23e73593",
+            "size": 3055144,
             "tags": [
                 "macplus"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261029_1875cc.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261215_080e4d.rbf"
         },
         "_Unstable/MegaCD_unstable_20260730_15c9a5.rbf": {
             "hash": "1f55672a1135259430d7d6c7ba465da7",
@@ -209,29 +209,29 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaCD_MiSTer/releases/download/unstable-builds/MegaCD_unstable_20260730_15c9a5.rbf"
         },
-        "_Unstable/MegaDrive_unstable_20261124_15ae80.rbf": {
-            "hash": "97a944ff2562baa3d9f1d16581a391bd",
-            "size": 4298048,
+        "_Unstable/MegaDrive_unstable_20261215_086c98.rbf": {
+            "hash": "8d92695ddf6263f12d03012bc05b8cea",
+            "size": 4315808,
             "tags": [
                 "megadrive"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261124_15ae80.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261214_1193af": {
-            "hash": "f647116c7f278d5dffe2feae5f6c565c",
-            "size": 1473316,
+        "_Unstable/MiSTer_unstable_20261215_083430": {
+            "hash": "6647743554ed9abfc00c0a7ca22e3725",
+            "size": 1477428,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261214_1193af"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261215_083430"
         },
-        "_Unstable/Minimig_unstable_20261209_1590df.rbf": {
-            "hash": "b8f35da8964eaeb2821ead7c15824e07",
-            "size": 4047776,
+        "_Unstable/Minimig_unstable_20261215_08ead6.rbf": {
+            "hash": "b7089b06be35a84b2cc0592ab878bdd4",
+            "size": 4115712,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261209_1590df.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261215_08ead6.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -281,13 +281,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/SMS_MiSTer/releases/download/unstable-builds/SMS_unstable_20261118_10770a.rbf"
         },
-        "_Unstable/SNES_unstable_20261214_109b0b.rbf": {
-            "hash": "b9ebb55849c602776f5647226f4d3328",
-            "size": 4444568,
+        "_Unstable/SNES_unstable_20261215_089c86.rbf": {
+            "hash": "ab621896d3775784801ccf3e819a25a1",
+            "size": 4445912,
             "tags": [
                 "snes"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261214_109b0b.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261215_089c86.rbf"
         },
         "_Unstable/ST-V_DualSDRAM_unstable_20261024_11671e.rbf": {
             "hash": "eb81fbd516a22100c7b4564707cd2a0f",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797321292,
+    "timestamp": 1797391292,
     "v": 1
 }
