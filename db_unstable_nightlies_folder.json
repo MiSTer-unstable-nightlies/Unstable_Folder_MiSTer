@@ -193,13 +193,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20261202_21aa61.rbf"
         },
-        "_Unstable/MacPlus_unstable_20261216_0335e4.rbf": {
-            "hash": "11ca4da2ada1a9ded504081da34a459b",
-            "size": 3110124,
+        "_Unstable/MacPlus_unstable_20261216_22195c.rbf": {
+            "hash": "00fb827f7f70afcd3f361a32e07c29f9",
+            "size": 3072104,
             "tags": [
                 "macplus"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261216_0335e4.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261216_22195c.rbf"
         },
         "_Unstable/MegaCD_unstable_20260730_15c9a5.rbf": {
             "hash": "1f55672a1135259430d7d6c7ba465da7",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261216_036d8b": {
-            "hash": "ae0095187db6d239c5c7f1e7e4d97270",
-            "size": 1477428,
+        "_Unstable/MiSTer_unstable_20261216_22e036": {
+            "hash": "154db09d01537a4afb122c53afb661aa",
+            "size": 1489828,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261216_036d8b"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261216_22e036"
         },
         "_Unstable/Minimig_unstable_20261215_08ead6.rbf": {
             "hash": "b7089b06be35a84b2cc0592ab878bdd4",
@@ -281,13 +281,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/SMS_MiSTer/releases/download/unstable-builds/SMS_unstable_20261118_10770a.rbf"
         },
-        "_Unstable/SNES_unstable_20261215_089c86.rbf": {
-            "hash": "ab621896d3775784801ccf3e819a25a1",
-            "size": 4445912,
+        "_Unstable/SNES_unstable_20261216_22b3a0.rbf": {
+            "hash": "d154271eb6a6d1b4cf3637a178e3648a",
+            "size": 4446040,
             "tags": [
                 "snes"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261215_089c86.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/SNES_MiSTer/releases/download/unstable-builds/SNES_unstable_20261216_22b3a0.rbf"
         },
         "_Unstable/ST-V_DualSDRAM_unstable_20261024_11671e.rbf": {
             "hash": "eb81fbd516a22100c7b4564707cd2a0f",
@@ -369,13 +369,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/X68000_MiSTer/releases/download/unstable-builds/X68000_unstable_20261102_09b5a0.rbf"
         },
-        "_Unstable/ZX-Spectrum_unstable_20261214_10cdaf.rbf": {
-            "hash": "deee58bda813001cac455977db4259eb",
-            "size": 3802152,
+        "_Unstable/ZX-Spectrum_unstable_20261216_22a2a5.rbf": {
+            "hash": "44f77f51a1019741dce69a3f28d06b97",
+            "size": 3729420,
             "tags": [
                 "zxspectrum"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261214_10cdaf.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/ZX-Spectrum_MISTer/releases/download/unstable-builds/ZX-Spectrum_unstable_20261216_22a2a5.rbf"
         },
         "_Unstable/ZXNext_unstable_20260928_14d6e3.rbf": {
             "hash": "2e1cbcb57133e5470632429d1dae09df",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797432519,
+    "timestamp": 1797475516,
     "v": 1
 }
