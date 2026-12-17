@@ -193,13 +193,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MSX_MiSTer/releases/download/unstable-builds/MSX_unstable_20261202_21aa61.rbf"
         },
-        "_Unstable/MacPlus_unstable_20261216_22195c.rbf": {
-            "hash": "00fb827f7f70afcd3f361a32e07c29f9",
-            "size": 3072104,
+        "_Unstable/MacPlus_unstable_20261217_094fe2.rbf": {
+            "hash": "e584502f88fcb6058ac75518d2ff310c",
+            "size": 3088156,
             "tags": [
                 "macplus"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261216_22195c.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/MacPlus_MiSTer/releases/download/unstable-builds/MacPlus_unstable_20261217_094fe2.rbf"
         },
         "_Unstable/MegaCD_unstable_20260730_15c9a5.rbf": {
             "hash": "1f55672a1135259430d7d6c7ba465da7",
@@ -217,21 +217,21 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261216_22e036": {
-            "hash": "154db09d01537a4afb122c53afb661aa",
+        "_Unstable/MiSTer_unstable_20261217_096aa4": {
+            "hash": "3484bf33a28c06faca442b4958942e0d",
             "size": 1489828,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261216_22e036"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261217_096aa4"
         },
-        "_Unstable/Minimig_unstable_20261215_08ead6.rbf": {
-            "hash": "b7089b06be35a84b2cc0592ab878bdd4",
-            "size": 4115712,
+        "_Unstable/Minimig_unstable_20261217_092a63.rbf": {
+            "hash": "caafae0fbe6a3a788ac1685e546f3909",
+            "size": 4032572,
             "tags": [
                 "minimig"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261215_08ead6.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261217_092a63.rbf"
         },
         "_Unstable/NES_unstable_20261116_1071c5.rbf": {
             "hash": "a34facfa3d4787097552169127ccfb34",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797475516,
+    "timestamp": 1797522631,
     "v": 1
 }
