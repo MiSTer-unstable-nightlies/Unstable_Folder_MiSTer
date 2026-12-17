@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261217_096aa4": {
-            "hash": "3484bf33a28c06faca442b4958942e0d",
-            "size": 1489828,
+        "_Unstable/MiSTer_unstable_20261217_2095f1": {
+            "hash": "ae961a205d049e7b3fc30e91c6ebd274",
+            "size": 1489840,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261217_096aa4"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261217_2095f1"
         },
         "_Unstable/Minimig_unstable_20261217_092a63.rbf": {
             "hash": "caafae0fbe6a3a788ac1685e546f3909",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797538308,
+    "timestamp": 1797550767,
     "v": 1
 }
