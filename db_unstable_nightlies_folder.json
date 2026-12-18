@@ -129,13 +129,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261218_152858.rbf"
         },
-        "_Unstable/CDi_unstable_20261207_18da43.rbf": {
-            "hash": "3ba9834c0c98fbd5bfb1e26f1fb606c2",
-            "size": 4003552,
+        "_Unstable/CDi_unstable_20261218_20b387.rbf": {
+            "hash": "de1e9d39c6f5a67536a59163f6717e4c",
+            "size": 4018504,
             "tags": [
                 "cdi"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/CDi_MiSTer/releases/download/unstable-builds/CDi_unstable_20261207_18da43.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/CDi_MiSTer/releases/download/unstable-builds/CDi_unstable_20261218_20b387.rbf"
         },
         "_Unstable/Chip8_unstable_20261120_1604b4.rbf": {
             "hash": "32913a6171eb3188df2845db51ba8a09",
@@ -354,8 +354,8 @@
             "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20261214_10a8bf.rbf"
         },
         "_Unstable/VideoBrain_unstable_20261213_2331e6.rbf": {
-            "hash": "9bf393d13d1024f3f102de77b8962a9d",
-            "size": 2975932,
+            "hash": "6ec4deadf74b5b4059459de90458df16",
+            "size": 4237048,
             "tags": [
                 "videobrain"
             ],
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797624913,
+    "timestamp": 1797637446,
     "v": 1
 }
