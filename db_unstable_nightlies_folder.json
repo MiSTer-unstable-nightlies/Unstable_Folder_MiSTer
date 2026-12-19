@@ -121,13 +121,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/AtariST_MiSTer/releases/download/unstable-builds/AtariST_unstable_20261116_10284c.rbf"
         },
-        "_Unstable/C64_unstable_20261218_152858.rbf": {
-            "hash": "8e4eac5568c880da97f43d2c79d3fd8e",
-            "size": 3988116,
+        "_Unstable/C64_unstable_20261218_231ed6.rbf": {
+            "hash": "fdfcc2af1352db8f317a4834252b7580",
+            "size": 3978832,
             "tags": [
                 "c64"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261218_152858.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/C64_MiSTer/releases/download/unstable-builds/C64_unstable_20261218_231ed6.rbf"
         },
         "_Unstable/CDi_unstable_20261218_20b387.rbf": {
             "hash": "de1e9d39c6f5a67536a59163f6717e4c",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261218_150466": {
-            "hash": "206fc67f9cf118c25917a7ee1484359e",
-            "size": 1489844,
+        "_Unstable/MiSTer_unstable_20261218_2301d7": {
+            "hash": "9056971db063d031b402e318cc53ddf8",
+            "size": 1493948,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261218_150466"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261218_2301d7"
         },
         "_Unstable/Minimig_unstable_20261217_092a63.rbf": {
             "hash": "caafae0fbe6a3a788ac1685e546f3909",
@@ -354,8 +354,8 @@
             "url": "https://github.com/MiSTer-unstable-nightlies/TurboGrafx16_MiSTer/releases/download/unstable-builds/TurboGrafx16_unstable_20261214_10a8bf.rbf"
         },
         "_Unstable/VideoBrain_unstable_20261213_2331e6.rbf": {
-            "hash": "6ec4deadf74b5b4059459de90458df16",
-            "size": 4237048,
+            "hash": "9bf393d13d1024f3f102de77b8962a9d",
+            "size": 2975932,
             "tags": [
                 "videobrain"
             ],
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797637446,
+    "timestamp": 1797650571,
     "v": 1
 }
