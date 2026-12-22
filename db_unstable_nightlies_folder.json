@@ -233,13 +233,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Minimig-AGA_MiSTer/releases/download/unstable-builds/Minimig_unstable_20261217_092a63.rbf"
         },
-        "_Unstable/NES_unstable_20261116_1071c5.rbf": {
-            "hash": "a34facfa3d4787097552169127ccfb34",
-            "size": 3391348,
+        "_Unstable/NES_unstable_20261222_037c3d.rbf": {
+            "hash": "c4998f01b8b7acb6b7a76565732615cb",
+            "size": 3427800,
             "tags": [
                 "nes"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/NES_MiSTer/releases/download/unstable-builds/NES_unstable_20261116_1071c5.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/NES_MiSTer/releases/download/unstable-builds/NES_unstable_20261222_037c3d.rbf"
         },
         "_Unstable/NeoGeo_unstable_20260519_061364.rbf": {
             "hash": "ed8374882e13084ce063e7bcb6c74c6e",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797890081,
+    "timestamp": 1797933077,
     "v": 1
 }
