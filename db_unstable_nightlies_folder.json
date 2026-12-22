@@ -41,13 +41,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Amstrad_MiSTer/releases/download/unstable-builds/Amstrad_unstable_20260509_149f20.rbf"
         },
-        "_Unstable/Apple-II_unstable_20261221_14629e.rbf": {
-            "hash": "65c0009acacb0f5cdc2d69bd651deea5",
-            "size": 4401240,
+        "_Unstable/Apple-II_unstable_20261222_109d61.rbf": {
+            "hash": "58c674efe194d3c6232568fdc3e09781",
+            "size": 4427780,
             "tags": [
                 "appleii"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261221_14629e.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Apple-II_MiSTer/releases/download/unstable-builds/Apple-II_unstable_20261222_109d61.rbf"
         },
         "_Unstable/Arcade-Galaga_unstable_20251210_0029d8.rbf": {
             "hash": "a6db608d547008de6aae134f0a2c4db8",
@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261221_14faae": {
-            "hash": "9fe7b7c59c5a718a5777caa3dbff33c0",
-            "size": 1563672,
+        "_Unstable/MiSTer_unstable_20261222_10ba32": {
+            "hash": "0a196c3d16a8c090ebc46f9d177f689a",
+            "size": 1563676,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261221_14faae"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261222_10ba32"
         },
         "_Unstable/Minimig_unstable_20261217_092a63.rbf": {
             "hash": "caafae0fbe6a3a788ac1685e546f3909",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1797933077,
+    "timestamp": 1797960016,
     "v": 1
 }
