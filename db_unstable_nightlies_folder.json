@@ -257,13 +257,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/PC88_MiSTer/releases/download/unstable-builds/PC88_unstable_20261208_05ed37.rbf"
         },
-        "_Unstable/PSX_unstable_20261217_2386cd.rbf": {
-            "hash": "3114922a8bec359494b286c3f61e880e",
-            "size": 4369188,
+        "_Unstable/PSX_unstable_20261224_160255.rbf": {
+            "hash": "f55ac4923aa6799ff2203764dec1327f",
+            "size": 4417836,
             "tags": [
                 "psx"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/PSX_MiSTer/releases/download/unstable-builds/PSX_unstable_20261217_2386cd.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/PSX_MiSTer/releases/download/unstable-builds/PSX_unstable_20261224_160255.rbf"
         },
         "_Unstable/S32X_unstable_20261120_16bd5b.rbf": {
             "hash": "456abc2faab28ce6afee7bcb29acd31e",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1798127035,
+    "timestamp": 1798145881,
     "v": 1
 }
