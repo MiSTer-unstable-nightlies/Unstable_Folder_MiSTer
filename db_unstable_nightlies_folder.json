@@ -321,13 +321,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/Saturn_MiSTer/releases/download/unstable-builds/Saturn_unstable_20261108_1807e9.rbf"
         },
-        "_Unstable/Studio-II_unstable_20261104_0905bf.rbf": {
-            "hash": "b66b64a444e3f98c7e0ab93d8eb45bfb",
-            "size": 2805272,
+        "_Unstable/Studio-II_unstable_20261228_03ba46.rbf": {
+            "hash": "04356e6fd8371dcb76bb9a607b13b41f",
+            "size": 2831756,
             "tags": [
                 "studioii"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/StudioII_MiSTer/releases/download/unstable-builds/Studio-II_unstable_20261104_0905bf.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/StudioII_MiSTer/releases/download/unstable-builds/Studio-II_unstable_20261228_03ba46.rbf"
         },
         "_Unstable/TatungEinstein_unstable_20251210_00e04e.rbf": {
             "hash": "239657c7b9b07000725b046579e0cfb9",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1798212161,
+    "timestamp": 1798457944,
     "v": 1
 }
