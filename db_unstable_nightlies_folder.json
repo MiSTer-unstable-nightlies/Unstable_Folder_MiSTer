@@ -217,13 +217,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/MegaDrive_MiSTer/releases/download/unstable-builds/MegaDrive_unstable_20261215_086c98.rbf"
         },
-        "_Unstable/MiSTer_unstable_20261224_08f3d5": {
-            "hash": "605912bfac046352b03f87d30c51d3fa",
-            "size": 1588316,
+        "_Unstable/MiSTer_unstable_20261229_048e64": {
+            "hash": "ddb3b0d00d5ffe8b63786f246037690e",
+            "size": 1608808,
             "tags": [
                 "mister"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261224_08f3d5"
+            "url": "https://github.com/MiSTer-unstable-nightlies/Main_MiSTer/releases/download/unstable-builds/MiSTer_unstable_20261229_048e64"
         },
         "_Unstable/Minimig_unstable_20261225_0865fa.rbf": {
             "hash": "0d9b6fc85da5175a5438acd3779572c0",
@@ -265,13 +265,13 @@
             ],
             "url": "https://github.com/MiSTer-unstable-nightlies/PSX_MiSTer/releases/download/unstable-builds/PSX_unstable_20261224_160255.rbf"
         },
-        "_Unstable/S32X_unstable_20261120_16bd5b.rbf": {
-            "hash": "456abc2faab28ce6afee7bcb29acd31e",
-            "size": 4287308,
+        "_Unstable/S32X_unstable_20261229_046ac4.rbf": {
+            "hash": "4348d313d024835bd6e2564b082c8f51",
+            "size": 4292856,
             "tags": [
                 "s32x"
             ],
-            "url": "https://github.com/MiSTer-unstable-nightlies/S32X_MiSTer/releases/download/unstable-builds/S32X_unstable_20261120_16bd5b.rbf"
+            "url": "https://github.com/MiSTer-unstable-nightlies/S32X_MiSTer/releases/download/unstable-builds/S32X_unstable_20261229_046ac4.rbf"
         },
         "_Unstable/SMS_unstable_20261118_10770a.rbf": {
             "hash": "d39167659fe0a0aed9f25bd8c3905a3b",
@@ -405,6 +405,6 @@
     "folders": {
         "_Unstable": {}
     },
-    "timestamp": 1798494056,
+    "timestamp": 1798547884,
     "v": 1
 }
